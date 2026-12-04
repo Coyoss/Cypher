@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cypher</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="pg-header">
+      <div class="pg-wordmark">
+        <img src="../icons/icon32.png" alt="" class="pg-mark" />
+        <div>
+          <p class="pg-name">Cypher</p>
+          <p class="pg-tagline">Monitorando esta página automaticamente</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="pg-master" id="pg-master" aria-label="Controle da proteção">
+      <div class="pg-master-row">
+        <div>
+          <p class="pg-master-label" id="pg-master-label">Proteção ativada</p>
+          <p class="pg-master-hint" id="pg-master-hint">
+            O Cypher está de olho nas páginas que você visita.
+          </p>
+        </div>
+        <label class="pg-switch pg-switch-lg">
+          <input type="checkbox" id="pg-master-toggle" aria-label="Ativar proteção" />
+          <span class="pg-slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <div id="pg-content">
+      <section class="pg-status" id="pg-status" aria-live="polite">
+        <p class="pg-domain" id="pg-domain">carregando.</p>
+        <p class="pg-status-line">
+          <span class="pg-dot" id="pg-dot" aria-hidden="true"></span>
+          <span id="pg-status-label">Analisando página</span>
+        </p>
+        <p class="pg-status-desc" id="pg-status-desc"></p>
+      </section>
+
+      <section id="pg-indicators-section" class="pg-block" hidden>
+        <p class="pg-eyebrow">O que foi encontrado</p>
+        <ul id="pg-indicators-list" class="pg-list"></ul>
+      </section>
+
+      <section class="pg-block" id="pg-site-section">
+        <label class="pg-site-control">
+          <input type="checkbox" id="pg-site-toggle" disabled />
+          <span id="pg-toggle-label">Analisar este site</span>
+        </label>
+      </section>
+    </div>
+
+    <p id="pg-disabled-message" class="pg-disabled-message" hidden>
+      Você não será avisado sobre sites perigosos enquanto a proteção estiver desativada.
+    </p>
+
+    <section id="pg-downloads-section" class="pg-block" hidden>
+      <p class="pg-eyebrow">Download em espera</p>
+      <div id="pg-downloads-list"></div>
+    </section>
+
+    <footer class="pg-footer">
+      <button id="pg-open-options" class="pg-text-link" type="button">
+        Configurações e histórico
+      </button>
+    </footer>
+
+    <script src="../lib/public-suffixes.js"></script>
+    <script src="../lib/url-analyzer.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

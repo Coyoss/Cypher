@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cypher — Configurações</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main class="pg-page">
+    <header class="pg-page-header">
+      <img src="../icons/icon48.png" alt="" class="pg-mark" />
+      <div>
+        <p class="pg-kicker">SEGURANÇA DE NAVEGAÇÃO</p>
+        <h1>Cypher</h1>
+        <p>Monitoramento ativo — configurações e histórico</p>
+      </div>
+      <span class="pg-version">v1.0.0</span>
+    </header>
+
+    <section class="pg-section">
+      <div class="pg-section-heading">
+        <span class="pg-section-icon" aria-hidden="true">01</span>
+        <h2>Funcionamento</h2>
+      </div>
+      <p class="pg-section-desc">
+        A detecção é automática e padronizada. O Cypher analisa os sinais encontrados e orienta você quando for necessário, sem exigir configurações técnicas.
+      </p>
+    </section>
+
+    <section class="pg-section">
+      <div class="pg-section-heading">
+        <span class="pg-section-icon" aria-hidden="true">02</span>
+        <h2>Downloads automáticos</h2>
+      </div>
+      <p class="pg-section-desc">
+        Downloads iniciados por você continuam normalmente. Os que não estiverem associados a uma
+        interação recente ficam pausados para confirmação.
+      </p>
+
+      <div class="pg-setting-grid">
+        <div class="pg-row">
+          <div>
+            <p class="pg-row-label">Bloquear downloads não solicitados</p>
+            <p class="pg-row-hint">Pausa automaticamente downloads iniciados sem uma ação direta do usuário, até você confirmar.</p>
+          </div>
+          <label class="pg-switch">
+            <input type="checkbox" id="pg-block-downloads" aria-label="Pausar downloads não solicitados" />
+            <span class="pg-slider"></span>
+          </label>
+        </div>
+
+      </div>
+
+      <div class="pg-actions">
+        <button id="pg-save" class="pg-btn-primary" type="button">Salvar</button>
+        <span id="pg-save-feedback" class="pg-save-feedback" role="status"></span>
+      </div>
+    </section>
+
+    <section class="pg-section">
+      <div class="pg-section-heading">
+        <span class="pg-section-icon" aria-hidden="true">03</span>
+        <h2>Exceções de sites</h2>
+      </div>
+      <p class="pg-section-desc">Reative a análise para domínios excluídos pelo popup.</p>
+      <ul id="pg-disabled-sites" class="pg-chip-list"></ul>
+      <p id="pg-no-disabled-sites" class="pg-empty-hint">Nenhuma exceção cadastrada.</p>
+    </section>
+
+    <section class="pg-section">
+      <div class="pg-section-header-row">
+        <div class="pg-section-heading">
+          <span class="pg-section-icon" aria-hidden="true">04</span>
+        <h2>Histórico de alertas</h2>
+        </div>
+        <button id="pg-clear-history" class="pg-btn-ghost" type="button">Limpar</button>
+      </div>
+      <p class="pg-section-desc">
+        Registra páginas e downloads sinalizados — base para os indicadores dos testes técnicos (seção 5.4 do TCC).
+      </p>
+
+      <div class="pg-table-wrap">
+        <table class="pg-table">
+          <thead>
+            <tr>
+              <th>Quando</th>
+              <th>Origem</th>
+              <th>Tipo</th>
+              <th>Nível</th>
+              <th>Score</th>
+              <th>Falso positivo?</th>
+            </tr>
+          </thead>
+          <tbody id="pg-history-body"></tbody>
+        </table>
+      </div>
+      <p id="pg-no-history" class="pg-empty-hint" hidden>Nenhum registro ainda.</p>
+    </section>
+    <footer class="pg-page-footer">Cypher <span>•</span> proteção e transparência durante a navegação</footer>
+  </main>
+
+  <script src="options.js"></script>
+</body>
+</html>

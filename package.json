@@ -1,0 +1,17 @@
+{
+  "name": "cypher-anti-phishing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extens\u00e3o acad\u00eamica de apoio \u00e0 identifica\u00e7\u00e3o de phishing",
+  "scripts": {
+    "test": "node --test tests/regression.test.cjs tests/robustness.test.cjs tests/content-flow.test.cjs tests/review.test.cjs",
+    "evaluate": "node tests/avaliar-urls.js validacao",
+    "evaluate:development": "node tests/avaliar-urls.js desenvolvimento",
+    "quality:gate": "node tests/avaliar-urls.js validacao --require-target",
+    "test:all": "node tests/run-all.cjs",
+    "test:audit": "node tests/audit-datasets.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
