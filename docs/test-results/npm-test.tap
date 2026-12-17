@@ -1,0 +1,500 @@
+
+> cypher-anti-phishing@1.0.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: sem banner isolado: https://google.com/
+ok 1 - sem banner isolado: https://google.com/
+  ---
+  duration_ms: 2.278041
+  type: 'test'
+  ...
+# Subtest: sem banner isolado: https://accounts.google.com/signin
+ok 2 - sem banner isolado: https://accounts.google.com/signin
+  ---
+  duration_ms: 0.437073
+  type: 'test'
+  ...
+# Subtest: sem banner isolado: https://www.itau.com.br/
+ok 3 - sem banner isolado: https://www.itau.com.br/
+  ---
+  duration_ms: 0.253623
+  type: 'test'
+  ...
+# Subtest: sem banner isolado: https://example.org/login
+ok 4 - sem banner isolado: https://example.org/login
+  ---
+  duration_ms: 11.047991
+  type: 'test'
+  ...
+# Subtest: sem banner isolado: https://site.vercel.app/
+ok 5 - sem banner isolado: https://site.vercel.app/
+  ---
+  duration_ms: 0.762752
+  type: 'test'
+  ...
+# Subtest: sem banner isolado: http://localhost:8765/
+ok 6 - sem banner isolado: http://localhost:8765/
+  ---
+  duration_ms: 0.293602
+  type: 'test'
+  ...
+# Subtest: sem banner isolado: https://bit.ly/foo
+ok 7 - sem banner isolado: https://bit.ly/foo
+  ---
+  duration_ms: 0.352258
+  type: 'test'
+  ...
+# Subtest: sem banner isolado: https://example.org/news/long-path
+ok 8 - sem banner isolado: https://example.org/news/long-path
+  ---
+  duration_ms: 0.883039
+  type: 'test'
+  ...
+# Subtest: alerta contextual: https://paypal-login.example/
+ok 9 - alerta contextual: https://paypal-login.example/
+  ---
+  duration_ms: 0.674162
+  type: 'test'
+  ...
+# Subtest: alerta contextual: https://paypallogin.example/
+ok 10 - alerta contextual: https://paypallogin.example/
+  ---
+  duration_ms: 0.518042
+  type: 'test'
+  ...
+# Subtest: alerta contextual: https://loginpaypal.example/
+ok 11 - alerta contextual: https://loginpaypal.example/
+  ---
+  duration_ms: 0.233924
+  type: 'test'
+  ...
+# Subtest: alerta contextual: https://google.example/verify
+ok 12 - alerta contextual: https://google.example/verify
+  ---
+  duration_ms: 0.119215
+  type: 'test'
+  ...
+# Subtest: alerta contextual: https://paypa1.example/login
+ok 13 - alerta contextual: https://paypa1.example/login
+  ---
+  duration_ms: 0.896318
+  type: 'test'
+  ...
+# Subtest: alerta contextual: https://google.com@example.org/
+ok 14 - alerta contextual: https://google.com@example.org/
+  ---
+  duration_ms: 1.218793
+  type: 'test'
+  ...
+# Subtest: reputação positiva prevalece mesmo em host conhecido
+ok 15 - reputação positiva prevalece mesmo em host conhecido
+  ---
+  duration_ms: 0.176439
+  type: 'test'
+  ...
+# Subtest: marca divergente com credencial é sinal médio
+ok 16 - marca divergente com credencial é sinal médio
+  ---
+  duration_ms: 1.287884
+  type: 'test'
+  ...
+# Subtest: marca divergente e pressão gera alto
+ok 17 - marca divergente e pressão gera alto
+  ---
+  duration_ms: 0.874527
+  type: 'test'
+  ...
+# Subtest: marca divergente e formulário externo gera alto
+ok 18 - marca divergente e formulário externo gera alto
+  ---
+  duration_ms: 2.425368
+  type: 'test'
+  ...
+# Subtest: formulário externo isolado não gera banner
+ok 19 - formulário externo isolado não gera banner
+  ---
+  duration_ms: 3.111186
+  type: 'test'
+  ...
+# Subtest: domínio registrável com PSL
+ok 20 - domínio registrável com PSL
+  ---
+  duration_ms: 0.110693
+  type: 'test'
+  ...
+# Subtest: URL inválida não lança exceção
+ok 21 - URL inválida não lança exceção
+  ---
+  duration_ms: 0.125685
+  type: 'test'
+  ...
+# Subtest: link exato para exe é permitido
+ok 22 - link exato para exe é permitido
+  ---
+  duration_ms: 0.19679
+  type: 'test'
+  ...
+# Subtest: clique em link comum não autoriza outro arquivo
+ok 23 - clique em link comum não autoriza outro arquivo
+  ---
+  duration_ms: 0.122069
+  type: 'test'
+  ...
+# Subtest: controle explícito permite download por CDN
+ok 24 - controle explícito permite download por CDN
+  ---
+  duration_ms: 0.093317
+  type: 'test'
+  ...
+# Subtest: gesto de origem diferente não autoriza download
+ok 25 - gesto de origem diferente não autoriza download
+  ---
+  duration_ms: 0.085596
+  type: 'test'
+  ...
+# Subtest: URL inválida não corresponde por acidente
+ok 26 - URL inválida não corresponde por acidente
+  ---
+  duration_ms: 0.079577
+  type: 'test'
+  ...
+# Subtest: hosts locais e IPs não chegam à API
+ok 27 - hosts locais e IPs não chegam à API
+  ---
+  duration_ms: 5.414034
+  type: 'test'
+  ...
+# Subtest: API deduplica chamadas simultâneas e remove credenciais e fragmento
+ok 28 - API deduplica chamadas simultâneas e remove credenciais e fragmento
+  ---
+  duration_ms: 5.504849
+  type: 'test'
+  ...
+# Subtest: API com resposta inesperada não declara consulta válida
+ok 29 - API com resposta inesperada não declara consulta válida
+  ---
+  duration_ms: 7.215584
+  type: 'test'
+  ...
+# Subtest: feed desativado não consulta rede
+ok 30 - feed desativado não consulta rede
+  ---
+  duration_ms: 9.48615
+  type: 'test'
+  ...
+# Subtest: feed fresco corresponde somente à URL exata
+ok 31 - feed fresco corresponde somente à URL exata
+  ---
+  duration_ms: 9.752646
+  type: 'test'
+  ...
+# Subtest: feed expirado não sinaliza ameaça mesmo com URL presente
+ok 32 - feed expirado não sinaliza ameaça mesmo com URL presente
+  ---
+  duration_ms: 5.799792
+  type: 'test'
+  ...
+# Subtest: feed positivo prevalece com Google desativado
+ok 33 - feed positivo prevalece com Google desativado
+  ---
+  duration_ms: 6.244236
+  type: 'test'
+  ...
+# Subtest: manifesto referencia recursos existentes
+ok 34 - manifesto referencia recursos existentes
+  ---
+  duration_ms: 0.634053
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: café.example
+ok 35 - IDN legítimo sem banner: café.example
+  ---
+  duration_ms: 18.095749
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: bücher.example
+ok 36 - IDN legítimo sem banner: bücher.example
+  ---
+  duration_ms: 1.026269
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: مثال.example
+ok 37 - IDN legítimo sem banner: مثال.example
+  ---
+  duration_ms: 1.966513
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: пример.example
+ok 38 - IDN legítimo sem banner: пример.example
+  ---
+  duration_ms: 0.946542
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: www.пример.example
+ok 39 - IDN legítimo sem banner: www.пример.example
+  ---
+  duration_ms: 1.600404
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: 日本語.example
+ok 40 - IDN legítimo sem banner: 日本語.example
+  ---
+  duration_ms: 1.492405
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: 日本語abc.example
+ok 41 - IDN legítimo sem banner: 日本語abc.example
+  ---
+  duration_ms: 1.565302
+  type: 'test'
+  ...
+# Subtest: IDN legítimo sem banner: 한글.example
+ok 42 - IDN legítimo sem banner: 한글.example
+  ---
+  duration_ms: 1.343656
+  type: 'test'
+  ...
+# Subtest: homógrafo de marca Unicode/Punycode equivalente: раураl.example
+ok 43 - homógrafo de marca Unicode/Punycode equivalente: раураl.example
+  ---
+  duration_ms: 3.721334
+  type: 'test'
+  ...
+# Subtest: homógrafo de marca Unicode/Punycode equivalente: gооgle.example
+ok 44 - homógrafo de marca Unicode/Punycode equivalente: gооgle.example
+  ---
+  duration_ms: 2.140529
+  type: 'test'
+  ...
+# Subtest: homógrafo de marca Unicode/Punycode equivalente: аpple.example
+ok 45 - homógrafo de marca Unicode/Punycode equivalente: аpple.example
+  ---
+  duration_ms: 3.217764
+  type: 'test'
+  ...
+# Subtest: homógrafo de marca Unicode/Punycode equivalente: ɡoogle.example
+ok 46 - homógrafo de marca Unicode/Punycode equivalente: ɡoogle.example
+  ---
+  duration_ms: 4.8607
+  type: 'test'
+  ...
+# Subtest: homógrafo de marca Unicode/Punycode equivalente: раураӏ.example
+ok 47 - homógrafo de marca Unicode/Punycode equivalente: раураӏ.example
+  ---
+  duration_ms: 1.622277
+  type: 'test'
+  ...
+# Subtest: homógrafo de marca Unicode/Punycode equivalente: аррӏе.example
+ok 48 - homógrafo de marca Unicode/Punycode equivalente: аррӏе.example
+  ---
+  duration_ms: 1.685019
+  type: 'test'
+  ...
+# Subtest: rótulo confundível genérico sem acusação: ه٥.example
+ok 49 - rótulo confundível genérico sem acusação: ه٥.example
+  ---
+  duration_ms: 0.736373
+  type: 'test'
+  ...
+# Subtest: rótulo confundível genérico sem acusação: ٥٥٥.example
+ok 50 - rótulo confundível genérico sem acusação: ٥٥٥.example
+  ---
+  duration_ms: 0.702553
+  type: 'test'
+  ...
+# Subtest: rótulo confundível genérico sem acusação: сосо.example
+ok 51 - rótulo confundível genérico sem acusação: сосо.example
+  ---
+  duration_ms: 0.649806
+  type: 'test'
+  ...
+# Subtest: rótulo confundível genérico sem acusação: ѕсоре.example
+ok 52 - rótulo confundível genérico sem acusação: ѕсоре.example
+  ---
+  duration_ms: 0.681773
+  type: 'test'
+  ...
+# Subtest: mistura de alfabetos: aра.example
+ok 53 - mistura de alfabetos: aра.example
+  ---
+  duration_ms: 1.005399
+  type: 'test'
+  ...
+# Subtest: mistura de alfabetos: пример.مثال.example
+ok 54 - mistura de alfabetos: пример.مثال.example
+  ---
+  duration_ms: 1.653402
+  type: 'test'
+  ...
+# Subtest: mistura de alfabetos: aра.مثال.example
+ok 55 - mistura de alfabetos: aра.مثال.example
+  ---
+  duration_ms: 1.079538
+  type: 'test'
+  ...
+# Subtest: caminho e parâmetros não são analisados como IDN
+ok 56 - caminho e parâmetros não são analisados como IDN
+  ---
+  duration_ms: 2.030698
+  type: 'test'
+  ...
+# Subtest: normalização de caixa, ponto final e IDN
+ok 57 - normalização de caixa, ponto final e IDN
+  ---
+  duration_ms: 0.2651
+  type: 'test'
+  ...
+# Subtest: decodificação RFC3492 coincide com Node
+ok 58 - decodificação RFC3492 coincide com Node
+  ---
+  duration_ms: 0.393268
+  type: 'test'
+  ...
+# Subtest: IDNA bidi inválido não causa exceção
+ok 59 - IDNA bidi inválido não causa exceção
+  ---
+  duration_ms: 0.189528
+  type: 'test'
+  ...
+# Subtest: Punycode não conta hífens artificiais
+ok 60 - Punycode não conta hífens artificiais
+  ---
+  duration_ms: 0.417404
+  type: 'test'
+  ...
+# Subtest: encurtador não alerta isoladamente, correlação com link divergente alerta
+ok 61 - encurtador não alerta isoladamente, correlação com link divergente alerta
+  ---
+  duration_ms: 0.872604
+  type: 'test'
+  ...
+# Subtest: pontuação external-form
+ok 62 - pontuação external-form
+  ---
+  duration_ms: 1.294183
+  type: 'test'
+  ...
+# Subtest: pontuação external-credential-form
+ok 63 - pontuação external-credential-form
+  ---
+  duration_ms: 1.401142
+  type: 'test'
+  ...
+# Subtest: pontuação link-destination-mismatch
+ok 64 - pontuação link-destination-mismatch
+  ---
+  duration_ms: 1.346611
+  type: 'test'
+  ...
+# Subtest: pontuação link-destination-mismatch+link-pressure
+ok 65 - pontuação link-destination-mismatch+link-pressure
+  ---
+  duration_ms: 1.146437
+  type: 'test'
+  ...
+# Subtest: pontuação external-credential-form+transparent-overlay
+ok 66 - pontuação external-credential-form+transparent-overlay
+  ---
+  duration_ms: 0.895367
+  type: 'test'
+  ...
+# Subtest: pontuação external-credential-form+meta-refresh-redirect
+ok 67 - pontuação external-credential-form+meta-refresh-redirect
+  ---
+  duration_ms: 1.370256
+  type: 'test'
+  ...
+# Subtest: pontuação hidden-iframe+external-iframe+shortened-link
+ok 68 - pontuação hidden-iframe+external-iframe+shortened-link
+  ---
+  duration_ms: 1.343206
+  type: 'test'
+  ...
+# Subtest: pontuação insecure-credentials
+ok 69 - pontuação insecure-credentials
+  ---
+  duration_ms: 1.369264
+  type: 'test'
+  ...
+# Subtest: pontuação credential-brand-mismatch+external-credential-form
+ok 70 - pontuação credential-brand-mismatch+external-credential-form
+  ---
+  duration_ms: 1.447599
+  type: 'test'
+  ...
+# Subtest: limiares fixos e reputação positiva
+ok 71 - limiares fixos e reputação positiva
+  ---
+  duration_ms: 0.465234
+  type: 'test'
+  ...
+# Subtest: worker: clique comum não libera arquivo; pausa, confirma e retoma
+ok 72 - worker: clique comum não libera arquivo; pausa, confirma e retoma
+  ---
+  duration_ms: 31.938272
+  type: 'test'
+  ...
+# Subtest: worker: link solicitado é permitido apenas uma vez
+ok 73 - worker: link solicitado é permitido apenas uma vez
+  ---
+  duration_ms: 7.377874
+  type: 'test'
+  ...
+# Subtest: worker: fontes automáticas e chave não exposta à interface
+ok 74 - worker: fontes automáticas e chave não exposta à interface
+  ---
+  duration_ms: 6.94043
+  type: 'test'
+  ...
+# Subtest: worker: política automática prevalece sobre preferências antigas
+ok 75 - worker: política automática prevalece sobre preferências antigas
+  ---
+  duration_ms: 11.221207
+  type: 'test'
+  ...
+# Subtest: worker: não cria novas exceções e permite restaurar antigas
+ok 76 - worker: não cria novas exceções e permite restaurar antigas
+  ---
+  duration_ms: 12.019
+  type: 'test'
+  ...
+# Subtest: worker: rejeita peso de conteúdo forjado e calcula com pesos oficiais
+ok 77 - worker: rejeita peso de conteúdo forjado e calcula com pesos oficiais
+  ---
+  duration_ms: 33.264053
+  type: 'test'
+  ...
+# Subtest: worker: origem divergente é rejeitada
+ok 78 - worker: origem divergente é rejeitada
+  ---
+  duration_ms: 9.773126
+  type: 'test'
+  ...
+# Subtest: worker: distribuição sem chave Google e com feed local opcional
+ok 79 - worker: distribuição sem chave Google e com feed local opcional
+  ---
+  duration_ms: 7.672596
+  type: 'test'
+  ...
+# Subtest: worker: novos sinais têm pesos canônicos e não são duplicados
+ok 80 - worker: novos sinais têm pesos canônicos e não são duplicados
+  ---
+  duration_ms: 12.131115
+  type: 'test'
+  ...
+# Subtest: worker: reanálises DOM reutilizam a mesma consulta de reputação
+ok 81 - worker: reanálises DOM reutilizam a mesma consulta de reputação
+  ---
+  duration_ms: 16.452903
+  type: 'test'
+  ...
+1..81
+# tests 81
+# suites 0
+# pass 81
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 238.90379

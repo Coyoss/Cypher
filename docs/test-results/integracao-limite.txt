@@ -1,0 +1,1 @@
+Tentativa de carregar extensão não compactada em Chromium 144.0.7559.96: service_workers=[]; navegação sintética retornou net::ERR_BLOCKED_BY_ADMINISTRATOR. Políticas gerenciadas: ExtensionInstallBlocklist=["*"], URLBlocklist=["*"]. Nenhuma política alterada.

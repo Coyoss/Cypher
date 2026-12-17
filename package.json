@@ -1,0 +1,15 @@
+{
+  "name": "cypher-anti-phishing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extensão acadêmica de apoio à identificação de phishing",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "test:all": "node --test tests/*.test.cjs",
+    "evaluate": "node tests/evaluate.cjs",
+    "test:dom": "python tests/dom-browser.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

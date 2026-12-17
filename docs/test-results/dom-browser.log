@@ -1,0 +1,41 @@
+Chromium: 144.0.7559.96
+test_base_relative (__main__.DOMTests.test_base_relative) ... ok
+test_brand_and_external (__main__.DOMTests.test_brand_and_external) ... ok
+test_decorative_overlay (__main__.DOMTests.test_decorative_overlay) ... ok
+test_distinct_hosting_tenants (__main__.DOMTests.test_distinct_hosting_tenants) ... ok
+test_dynamic_banner_and_submit (__main__.DOMTests.test_dynamic_banner_and_submit) ... ok
+test_dynamic_link_href (__main__.DOMTests.test_dynamic_link_href) ... ok
+test_empty_action_ignores_base (__main__.DOMTests.test_empty_action_ignores_base) ... ok
+test_external_credential_and_pressure (__main__.DOMTests.test_external_credential_and_pressure) ... ok
+test_external_form_without_sensitive (__main__.DOMTests.test_external_form_without_sensitive) ... ok
+test_external_iframe (__main__.DOMTests.test_external_iframe) ... ok
+test_external_login_only (__main__.DOMTests.test_external_login_only) ... ok
+test_formaction_and_external_association (__main__.DOMTests.test_formaction_and_external_association) ... ok
+test_hidden_iframe (__main__.DOMTests.test_hidden_iframe) ... ok
+test_hidden_metadata_not_sensitive (__main__.DOMTests.test_hidden_metadata_not_sensitive) ... ok
+test_hidden_password_not_credential_request (__main__.DOMTests.test_hidden_password_not_credential_request) ... ok
+test_homograph_and_password (__main__.DOMTests.test_homograph_and_password) ... ok
+test_http_credentials (__main__.DOMTests.test_http_credentials) ... ok
+test_insecure_action (__main__.DOMTests.test_insecure_action) ... ok
+test_large_dom_bounded (__main__.DOMTests.test_large_dom_bounded) ...  DOM sintético 3000 links: 31.3 ms (inclui IPC)
+ok
+test_link_legitimate_same_domain (__main__.DOMTests.test_link_legitimate_same_domain) ... ok
+test_link_mismatch (__main__.DOMTests.test_link_mismatch) ... ok
+test_meta_refresh (__main__.DOMTests.test_meta_refresh) ... ok
+test_mismatch_with_pressure (__main__.DOMTests.test_mismatch_with_pressure) ... ok
+test_noninteractive_overlay (__main__.DOMTests.test_noninteractive_overlay) ... ok
+test_ordinary_login (__main__.DOMTests.test_ordinary_login) ... ok
+test_overlay (__main__.DOMTests.test_overlay) ... ok
+test_pressure_only_login (__main__.DOMTests.test_pressure_only_login) ... ok
+test_privacy_and_editable_text (__main__.DOMTests.test_privacy_and_editable_text) ... ok
+test_relative_base_updated (__main__.DOMTests.test_relative_base_updated) ... ok
+test_same_registrable (__main__.DOMTests.test_same_registrable) ... ok
+test_sensitive_card (__main__.DOMTests.test_sensitive_card) ... ok
+test_sensitive_cpf (__main__.DOMTests.test_sensitive_cpf) ... ok
+test_sensitive_otp (__main__.DOMTests.test_sensitive_otp) ... ok
+test_shortened_link (__main__.DOMTests.test_shortened_link) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 7.280s
+
+OK

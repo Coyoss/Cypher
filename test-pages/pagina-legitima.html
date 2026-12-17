@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; frame-src about:; form-action 'none'; base-uri 'none'" />
+  <title>Portal do Cliente — Acesso à Conta</title>
+  <style>
+    body { font-family: -apple-system, Arial, sans-serif; max-width: 380px; margin: 60px auto; color: #1f2a24; }
+    .card { border: 1px solid #dfe4df; border-radius: 10px; padding: 24px; }
+    label { display: block; font-size: 13px; margin: 12px 0 4px 0; }
+    input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+    button { margin-top: 16px; width: 100%; padding: 10px; background: #0f6e56; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h2>Portal do Cliente</h2>
+  <div class="card">
+    <p>Página de demonstração — comportamento legítimo (sem indicadores de phishing) para uso nos testes técnicos em ambiente controlado (seção 5.4 do TCC).</p>
+    <!-- Formulário envia para o próprio domínio: não deve disparar alerta -->
+    <form action="/login" method="post">
+      <label for="user">Usuário</label>
+      <input id="user" type="text" name="user" autocomplete="off" />
+      <label for="pass">Senha</label>
+      <input id="pass" type="password" name="pass" autocomplete="off" />
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+</body>
+</html>
